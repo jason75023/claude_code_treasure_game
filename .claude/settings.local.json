@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(node --import tsx/esm server/index.ts)",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/signup -H \"Content-Type: application/json\" -d \"{\\\\\"username\\\\\":\\\\\"testuser\\\\\",\\\\\"password\\\\\":\\\\\"password123\\\\\"}\")",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/signin -H \"Content-Type: application/json\" -d \"{\\\\\"username\\\\\":\\\\\"testuser\\\\\",\\\\\"password\\\\\":\\\\\"password123\\\\\"}\")",
+      "Bash(npx tsx:*)",
+      "Bash(curl -s http://localhost:3001/api/auth/signup)",
+      "Bash(curl -s -X POST http://localhost:3001/api/scores -H 'Content-Type: application/json' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NzUzNDg4MjMsImV4cCI6MTc3NTk1MzYyM30.WHfch_niY8lpeVQ3MLGU5s5aFcnjRwXPpx5PbTVFOPk' -d '{\"score\":100,\"outcome\":\"win\"}')",
+      "Bash(curl -s http://localhost:3001/api/scores/me -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsInVzZXJuYW1lIjoidGVzdHVzZXIiLCJpYXQiOjE3NzUzNDg4MjMsImV4cCI6MTc3NTk1MzYyM30.WHfch_niY8lpeVQ3MLGU5s5aFcnjRwXPpx5PbTVFOPk')",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/signin -H \"Content-Type: application/json\" -d \"{\\\\\"username\\\\\":\\\\\"testuser\\\\\",\\\\\"password\\\\\":\\\\\"wrongpass\\\\\"}\")",
+      "Bash(pkill -f \"tsx server/index.ts\")",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Skill(keybindings-help)",
+      "Bash(vercel:*)",
+      "Bash(openssl rand:*)",
+      "Bash(git --version)",
+      "Bash(npx gh-pages:*)"
+    ]
+  }
+}
